@@ -10,7 +10,7 @@ Interactive atlases of the future magnitude of high-temperature extreme events a
 
 Related Publications
 ------------------------------------------------------------------------------------------------------------------------------
-Gallardo, V., Sánchez-Gómez, E., Riber, E., Gowree, E. & Jiménez-Guerrero, P. (under revision). Climate change impacts on aviation emissions and aircraft engine performance at takeoff. Available at SSRN: http://dx.doi.org/10.2139/ssrn.6904228
+Gallardo, V., Sánchez-Gómez, E., Riber, E., Gowree, E. & Jiménez-Guerrero, P. (ACCEPTED). Climate change impacts on aviation emissions and aircraft engine performance at takeoff. Available at SSRN: http://dx.doi.org/10.2139/ssrn.6904228
 
 Gallardo, V., Sánchez-Gómez, E., Riber, E., Bonnet, S. & Jiménez-Guerrero, P. (2026). Assessing Climate Change Impacts on Aircraft TakeOff Performance: Potential Consequences of Increasing High-Temperature Extremes at Euro-Mediterranean airports, Climatic Change. DOI: https://doi.org/10.1007/s10584-026-04105-8
 
